@@ -1,0 +1,3 @@
+#install these packages by running the following command in your venv
+# pip install -r requirements.txt
+requests

@@ -1,0 +1,48 @@
+Received: from AS8PR07MB8021.eurprd07.prod.outlook.com (2603:10a6:20b:39f::17)
+ by AM0PR07MB6132.eurprd07.prod.outlook.com with HTTPS; Tue, 18 Feb 2025
+ 12:38:33 +0000
+Received: from AM0PR07MB6132.eurprd07.prod.outlook.com (2603:10a6:208:11a::19)
+ by AS8PR07MB8021.eurprd07.prod.outlook.com (2603:10a6:20b:39f::17) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8466.14; Tue, 18 Feb
+ 2025 12:38:32 +0000
+Received: from AM0PR07MB6132.eurprd07.prod.outlook.com
+ ([fe80::f428:5b2b:92d2:1a82]) by AM0PR07MB6132.eurprd07.prod.outlook.com
+ ([fe80::f428:5b2b:92d2:1a82%4]) with mapi id 15.20.8445.017; Tue, 18 Feb 2025
+ 12:38:32 +0000
+From: Shirin KALANTARI <Shirin.KALANTARI@howest.be>
+To: Shirin KALANTARI <Shirin.KALANTARI@howest.be>
+CC: Shirin KALANTARI <Shirin.KALANTARI@howest.be>
+Subject: SACA Exercise 3 - Hello World!
+Thread-Topic: SACA Exercise 3 - Hello World!
+Thread-Index: AQHbggHLKmgcqVkVG0O5MBviNHE0Hw==
+Date: Tue, 18 Feb 2025 12:38:32 +0000
+Message-ID:
+	<AM0PR07MB6132C69B72CE6FC275F531158FFA2@AM0PR07MB6132.eurprd07.prod.outlook.com>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: AM0PR07MB6132.eurprd07.prod.outlook.com
+X-MS-Has-Attach:
+X-MS-Exchange-Organization-Network-Message-Id:
+	833e1759-a0df-458b-7dfc-08dd501927ab
+X-MS-Exchange-Organization-SCL: 1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+msip_labels:
+x-ms-publictraffictype: Email
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910001)(944506478)(944626604)(920097)(425001)(930097)(140003)(1420198);
+X-Microsoft-Antispam-Message-Info:
+	YJg85faSI8RR3Aum89tpJ9loxZVMTPmjKLCnm+z1oVjRE3aMWkEAOU7ycclqIIA7wax9nsllJb+T1Ueuytv2WgSt6VbpfDyLmzWYTKjUqn56OFnUjenazPJHUHYL5VyxgVvO0AGeQDEmDILEm5JMnDS9Kiiz6oCsjmIlBqDeLOc74Dav9HfatVjamJ8nxE9fx2JZHmgq3fcv3f9uVn1EWBo8WGkb9DM0MTwfGyg7SIdhxNXjjP9K6nXcXMQb+d0PPgDTxw/qZQ9YanEordqFk8k82DvFwJwN3uEicPDAQ9KMLZMlUbxmQYldS1CQ3VNoxSona5+Io5qr699BMni7vfXa5J8vhg8kYiOP0GGpOj3i2P5+qrnNp6H8jHFTb3EBcUoYfO7xRuOxaVp5G5jHRHDCvqdU7LdmZcsAKJ8FxJzsRcIb/EzwxS2YhWL99bzwkb/6DmNJe1WkSKF9hizI/U5pgqbZ6b+gTQf8W6Hbz7bC+2J4gumuxb+EqXU6YyG6K/zzp1uU+VtJLD1WESpT+/0rQiEaL70xg/M8MQSDwOtPXgZ9T3SyK3WqBp6fYhD2ptrnKGTtG2ks9c/6HJbrpGjo3WM1GXRzYTbbKQKGWJ7r7CKIpTa6oQSlyWPRzf00UoptaGnNry6CsaHoB0VTAyt4g73m5bowp8dPBTaxcujNEPSn1siZSXSggQo3VHAD6PzAT94QNb2Iv2qj08wQ5n8OwpWoZzV7C2dxM0T9r5nS43wTc3xXC9MaBHj3NjouI29PGl8FxaW7ulTNdZtoEL/HblBLG1VRDyQ1IvyUD8g=
+Content-Type: text/plain; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Dear SACA students,=0A=
+=0A=
+You're doing a great job.=0A=
+=0A=
+Best,=0A=
+Shirin=

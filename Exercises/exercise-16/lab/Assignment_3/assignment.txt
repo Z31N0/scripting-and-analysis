@@ -1,0 +1,10 @@
+0.Create a bash script called backup_to_tar.sh
+
+1.first hardcode the path and directory
+
+2.Generate the file name by using filename-date-backup.tar.gz
+
+3.use the tar command to compress the file using the tar command
+
+4.Remove the hardcoded path and pass the arguments when calling the scripts
+

@@ -1,0 +1,5 @@
+Automated Folder Organizer
+
+Create a script that expects a path to a folder and that scans that directory. In that folder looks at each file extention
+ and then creates a dir for that extention and moves those files into that folder
+

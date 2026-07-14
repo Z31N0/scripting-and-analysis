@@ -1,0 +1,4 @@
+Generates a random 12-character password (mix of letters, numbers, symbols).
+Allows the user to specify length via argument (e.g., ./passgen.sh 16).
+
+do this in either bash or powershell

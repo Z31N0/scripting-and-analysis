@@ -1,0 +1,42 @@
+## used:
+- subprocess
+- platform 
+- re 
+- **winreg** 
+- time 
+- datetime
+- random 
+- **typing**(Optional, List, Dict)
+- **whois** 
+- socket 
+- requests 
+- **ipwhois** 
+- BeautifulSoup 
+- **googlesearch** 
+- Base64 
+- Pathlib 
+- shutil 
+- send2trash 
+- scapy 
+- paramikio 
+- OS 
+- **Logging** 
+- **getpass** 
+- threading 
+- sys
+- struct
+- **csv**
+- selenium
+- **hashlib**
+- **cryptography**(fernet, hashes, PBKDF2HMAC, default_backend)
+- **mimetypes**
+- argparse 
+- itertools
+- fnmatch
+- email
+- glob
+- http
+- json
+- **urllib**
+---
+## to use:

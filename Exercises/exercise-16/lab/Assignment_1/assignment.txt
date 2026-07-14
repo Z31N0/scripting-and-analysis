@@ -1,0 +1,1 @@
+Translate the provided Python number guessing game into both a bash and in powershell

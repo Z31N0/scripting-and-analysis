@@ -1,0 +1,12 @@
+Spam filters are complex systems to check if an email is spam or not. This can be done in many different ways.
+We can estimate if an email is spam by looking at its contents and assigning a probability to the chance it is spam.
+In more complex methods, we could use advanced math or AI models but for now you are given access to the following
+array called with words that frequently appear in spam mails.
+
+  "free", "win", "urgent", "offer", "limited time", "claim", "click here",
+  "prize", "congratulations", "exclusive", "winner", "award", "risk-free",
+  "limited", "special deal", "download", "secure", "get paid", "money",
+  "100% free", "act now", "instant", "opportunity", "guaranteed"
+
+Go through each email and try and classify them based on the amount of words that are also present in the above word
+array
